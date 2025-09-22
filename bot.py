@@ -1,7 +1,8 @@
 from telegram import Update
 from telegram.ext import ApplicationBuilder, ContextTypes, MessageHandler, filters
 
-TOKEN = "8481140753:AAFdEjEjjgX9YVTp0jH9qpEd-DwIdwUpkHA"
+from config import TOKEN
+
 WELCOME_TEMPLATE = "Welcome, {name}! Glad to have you in {chat}!"
 
 async def welcome_new_member(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
